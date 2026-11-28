@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <remote fetch="https://git.codelinaro.org/clo/la" name="clo-la"/>
+    <default remote="clo-la" revision="dummy_revision" sync-c="true" sync-tags="false"/>
+    <project remote="clo-la" name="kernel/qcom" path="kernel_platform/kernel" revision="b911c3a9746e63884cbb5a9d8e0dc884f2e6fb10" upstream="refs/heads/kernel.qclinux.1.0.r11-rel"/>
+</manifest>
